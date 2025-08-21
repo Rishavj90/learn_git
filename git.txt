@@ -2,3 +2,6 @@ git init //Initializes a new Git repository
 git add . (. period) //saves progress of all files
 git commit -m "Message" //commits all the edits
 git log //lists all the commits 
+
+//we can move back to our last progress
+git checkout {hashcode of commit in git log}
